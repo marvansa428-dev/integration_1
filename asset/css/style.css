@@ -1,0 +1,8 @@
+@media (min-width: 1024px) {
+    header{
+        height: 150px;
+    }
+    .info{
+        height: 250px;
+    }
+}
